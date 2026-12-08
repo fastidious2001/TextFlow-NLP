@@ -1,0 +1,4 @@
+Natural language processing helps computers work with human language.
+A text analysis pipeline can clean text, identify tokens, count frequent terms,
+and prepare structured features for later analysis. This sample is synthetic
+and exists only to demonstrate the TextFlow prototype.
